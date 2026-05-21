@@ -1,0 +1,246 @@
+[0m11:37:02.560236 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1094f51f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ba43e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ba4140>]}
+
+
+============================== 11:37:02.562199 | c54a8a70-6af8-452c-afde-b8930fd5f394 ==============================
+[0m11:37:02.562199 [info ] [MainThread]: Running with dbt=1.11.8
+[0m11:37:02.562434 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'write_json': 'True', 'target_path': 'None', 'log_path': 'logs', 'profiles_dir': '/Users/veenasrinivasan/.dbt', 'empty': 'None', 'use_experimental_parser': 'False', 'log_format': 'default', 'debug': 'False', 'no_print': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'warn_error': 'None', 'use_colors': 'True', 'printer_width': '80', 'invocation_command': 'dbt init', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'cache_selected_only': 'False', 'indirect_selection': 'eager'}
+[0m11:37:02.565928 [info ] [MainThread]: Creating dbt configuration folder at /Users/veenasrinivasan/.dbt
+[0m11:38:37.073657 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:38:37.079012 [info ] [MainThread]: 
+Your new dbt project "aws_dbt_snowflake_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:38:37.079549 [info ] [MainThread]: Setting up your profile.
+[0m11:38:37.080121 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m11:38:37.102076 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 94.57254, "process_in_blocks": "0", "process_kernel_time": 0.088122, "process_mem_max_rss": "109412352", "process_out_blocks": "0", "process_user_time": 0.493743}
+[0m11:38:37.102413 [debug] [MainThread]: Command `dbt init` failed at 11:38:37.102358 after 94.57 seconds
+[0m11:38:37.102606 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ba41d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ba73b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1092d5fa0>]}
+[0m11:38:37.102814 [debug] [MainThread]: Flushing usage events
+[0m11:38:37.523364 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:40:41.873714 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108725c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10945ffe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109494290>]}
+
+
+============================== 11:40:41.875289 | 1c52888f-5637-4813-938f-cc56e1190c5e ==============================
+[0m11:40:41.875289 [info ] [MainThread]: Running with dbt=1.11.8
+[0m11:40:41.875528 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'log_path': 'logs', 'use_colors': 'True', 'warn_error': 'None', 'profiles_dir': '/Users/veenasrinivasan/.dbt', 'indirect_selection': 'eager', 'fail_fast': 'False', 'target_path': 'None', 'write_json': 'True', 'static_parser': 'True', 'invocation_command': 'dbt init', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'empty': 'None', 'log_cache_events': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'printer_width': '80', 'no_print': 'None'}
+[0m11:40:50.565807 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:40:50.572263 [info ] [MainThread]: 
+Your new dbt project "vg_snowflake" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:40:50.572707 [info ] [MainThread]: Setting up your profile.
+[0m11:40:50.573445 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m11:40:50.575240 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 8.725331, "process_in_blocks": "0", "process_kernel_time": 0.079292, "process_mem_max_rss": "109363200", "process_out_blocks": "0", "process_user_time": 0.474338}
+[0m11:40:50.575950 [debug] [MainThread]: Command `dbt init` failed at 11:40:50.575862 after 8.73 seconds
+[0m11:40:50.576291 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108f2a570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10934c950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109494320>]}
+[0m11:40:50.576591 [debug] [MainThread]: Flushing usage events
+[0m11:40:51.045762 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:50:30.533825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104a9af00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109883fe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1098b8200>]}
+
+
+============================== 11:50:30.536025 | eda25888-860c-4093-96c3-2972758314e6 ==============================
+[0m11:50:30.536025 [info ] [MainThread]: Running with dbt=1.11.8
+[0m11:50:30.536283 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'printer_width': '80', 'cache_selected_only': 'False', 'write_json': 'True', 'target_path': 'None', 'indirect_selection': 'eager', 'log_path': 'logs', 'debug': 'False', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'partial_parse': 'True', 'profiles_dir': '/Users/veenasrinivasan/.dbt', 'version_check': 'True', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'log_format': 'default', 'fail_fast': 'False', 'introspect': 'True', 'no_print': 'None', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'empty': 'None'}
+[0m11:50:55.030331 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:50:55.039172 [info ] [MainThread]: 
+Your new dbt project "vg_snow" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:50:55.039832 [info ] [MainThread]: Setting up your profile.
+[0m11:50:55.040721 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m11:50:55.044099 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 24.53582, "process_in_blocks": "0", "process_kernel_time": 0.106459, "process_mem_max_rss": "109903872", "process_out_blocks": "0", "process_user_time": 0.480774}
+[0m11:50:55.045450 [debug] [MainThread]: Command `dbt init` failed at 11:50:55.045280 after 24.54 seconds
+[0m11:50:55.045999 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1098b8320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109883e30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10776cdd0>]}
+[0m11:50:55.046465 [debug] [MainThread]: Flushing usage events
+[0m11:50:55.527145 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:52:52.304801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102768ef0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053dc410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053dc170>]}
+
+
+============================== 11:52:52.307050 | 8611a631-1887-4352-aa64-1af3e97d9bad ==============================
+[0m11:52:52.307050 [info ] [MainThread]: Running with dbt=1.11.8
+[0m11:52:52.307294 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'log_path': 'logs', 'empty': 'None', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'static_parser': 'True', 'version_check': 'True', 'profiles_dir': '/Users/veenasrinivasan/.dbt', 'target_path': 'None', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'printer_width': '80', 'debug': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'quiet': 'False'}
+[0m11:56:38.574286 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:56:38.583871 [info ] [MainThread]: 
+Your new dbt project "aws_dbt_snowflake_vgproject" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:56:38.584707 [info ] [MainThread]: Setting up your profile.
+[0m11:56:38.586461 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m11:56:38.590040 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 194.97237, "process_in_blocks": "0", "process_kernel_time": 0.102702, "process_mem_max_rss": "108281856", "process_out_blocks": "0", "process_user_time": 0.475747}
+[0m11:56:38.590666 [debug] [MainThread]: Command `dbt init` failed at 11:56:38.590548 after 194.97 seconds
+[0m11:56:38.591250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050aa960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1051813a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053a7e90>]}
+[0m11:56:38.591697 [debug] [MainThread]: Flushing usage events
+[0m11:56:39.072593 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:00:50.171287 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c11b260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c67fa10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c67ff20>]}
+
+
+============================== 12:00:50.173348 | 0696da0b-3d40-432a-9cb3-c437dca9e39e ==============================
+[0m12:00:50.173348 [info ] [MainThread]: Running with dbt=1.11.8
+[0m12:00:50.173581 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'no_print': 'None', 'profiles_dir': '/Users/veenasrinivasan/.dbt', 'indirect_selection': 'eager', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'partial_parse': 'True', 'warn_error': 'None', 'log_cache_events': 'False', 'log_format': 'default', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'target_path': 'None', 'introspect': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'debug': 'False', 'printer_width': '80', 'log_path': 'logs', 'version_check': 'True', 'static_parser': 'True'}
+[0m12:01:09.697443 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m12:01:09.705414 [info ] [MainThread]: 
+Your new dbt project "aws_dbt_snowflake_vgproject" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:01:09.706030 [info ] [MainThread]: Setting up your profile.
+[0m12:01:09.706826 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m12:01:09.708610 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 19.562584, "process_in_blocks": "0", "process_kernel_time": 0.093539, "process_mem_max_rss": "109838336", "process_out_blocks": "0", "process_user_time": 0.49151}
+[0m12:01:09.709406 [debug] [MainThread]: Command `dbt init` failed at 12:01:09.709318 after 19.56 seconds
+[0m12:01:09.709771 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c4b5a30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c71dc40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c67fc80>]}
+[0m12:01:09.710167 [debug] [MainThread]: Flushing usage events
+[0m12:01:10.144198 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:20:36.068908 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105e621b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106bc4980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106bc46e0>]}
+
+
+============================== 12:20:36.071109 | a3da580a-a328-4b00-9713-76105d15f7ae ==============================
+[0m12:20:36.071109 [info ] [MainThread]: Running with dbt=1.11.8
+[0m12:20:36.071348 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'write_json': 'True', 'log_cache_events': 'False', 'quiet': 'False', 'partial_parse': 'True', 'target_path': 'None', 'invocation_command': 'dbt init', 'printer_width': '80', 'fail_fast': 'False', 'profiles_dir': '/Users/veenasrinivasan/.dbt', 'use_colors': 'True', 'introspect': 'True', 'no_print': 'None', 'debug': 'False', 'empty': 'None', 'static_parser': 'True'}
+[0m12:20:56.179491 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m12:20:56.183589 [info ] [MainThread]: 
+Your new dbt project "aws_dbt_snowflake_vgproject" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:20:56.183871 [info ] [MainThread]: Setting up your profile.
+[0m12:20:56.184243 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m12:20:56.185640 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 20.148827, "process_in_blocks": "0", "process_kernel_time": 0.08538, "process_mem_max_rss": "109068288", "process_out_blocks": "0", "process_user_time": 0.478366}
+[0m12:20:56.186059 [debug] [MainThread]: Command `dbt init` failed at 12:20:56.185995 after 20.15 seconds
+[0m12:20:56.186252 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106b3ce30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105db7290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10692c860>]}
+[0m12:20:56.186448 [debug] [MainThread]: Flushing usage events
+[0m12:20:56.620511 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:23:45.852834 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a106030>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a9bcc20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a9bc8f0>]}
+
+
+============================== 12:23:45.855730 | 49d1a08b-6ce4-4c2f-b94e-635d93e409f9 ==============================
+[0m12:23:45.855730 [info ] [MainThread]: Running with dbt=1.11.8
+[0m12:23:45.855965 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'quiet': 'False', 'log_format': 'default', 'printer_width': '80', 'debug': 'False', 'no_print': 'None', 'target_path': 'None', 'log_cache_events': 'False', 'write_json': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'introspect': 'True', 'warn_error': 'None', 'use_colors': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'empty': 'None', 'invocation_command': 'dbt init', 'static_parser': 'True', 'partial_parse': 'True', 'profiles_dir': '/Users/veenasrinivasan/.dbt', 'use_experimental_parser': 'False'}
+[0m12:24:07.301703 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m12:24:07.310753 [info ] [MainThread]: 
+Your new dbt project "aws_dbt_snowflake_vgproject" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:24:07.311345 [info ] [MainThread]: Setting up your profile.
+[0m12:24:12.105793 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:24:12.106014 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:24:12.106126 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:30:39.885854 [info ] [MainThread]: Profile aws_dbt_snowflake_vgproject written to /Users/veenasrinivasan/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:30:39.891107 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 414.06522, "process_in_blocks": "0", "process_kernel_time": 0.13164, "process_mem_max_rss": "133332992", "process_out_blocks": "0", "process_user_time": 0.610334}
+[0m12:30:39.893552 [debug] [MainThread]: Command `dbt init` succeeded at 12:30:39.893341 after 414.07 seconds
+[0m12:30:39.894248 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a679190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a9bcc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11a9bcb90>]}
+[0m12:30:39.894821 [debug] [MainThread]: Flushing usage events
+[0m12:30:40.337735 [debug] [MainThread]: An error was encountered while trying to flush usage events
+{"data":{"log_version":3,"version":"=2.0.0-preview.175"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e27dc-4191-7690-924d-b602bd2d706c","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.175","name":"MainReportVersion","pid":13578,"thread":"tokio-rt-worker","ts":"2026-05-14T19:00:06.675209Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"/Users/veenasrinivasan/.local/bin/dbt license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e27dc-4191-7690-924d-b602bd2d706c","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":13578,"thread":"tokio-rt-worker","ts":"2026-05-14T19:00:06.675225Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e27dc-4191-7690-924d-b602bd2d706c","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":13578,"thread":"tokio-rt-worker","ts":"2026-05-14T19:00:06.675491Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e27dc-4191-7690-924d-b602bd2d706c","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":13578,"thread":"tokio-rt-worker","ts":"2026-05-14T19:00:06.675783Z"}}
+{"data":{"completed_at":"2026-05-14T19:00:06.790804Z","elapsed":0.1157199963927269,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e27dc-4191-7690-924d-b602bd2d706c","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [115ms]","name":"CommandCompleted","pid":13578,"thread":"tokio-rt-worker","ts":"2026-05-14T19:00:06.790874Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.175"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e27e7-d61d-7701-80eb-58e6b8aa983c","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.175","name":"MainReportVersion","pid":14790,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:45.598083Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"/Users/veenasrinivasan/.local/bin/dbt license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e27e7-d61d-7701-80eb-58e6b8aa983c","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":14790,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:45.598101Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e27e7-d61d-7701-80eb-58e6b8aa983c","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":14790,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:45.598232Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e27e7-d61d-7701-80eb-58e6b8aa983c","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":14790,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:45.598282Z"}}
+{"data":{"completed_at":"2026-05-14T19:12:45.717768Z","elapsed":0.11979100108146667,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e27e7-d61d-7701-80eb-58e6b8aa983c","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [119ms]","name":"CommandCompleted","pid":14790,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:45.717856Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.175"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e27e8-0b0c-7490-b16c-066da02068f8","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.175","name":"MainReportVersion","pid":15169,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:59.149579Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"/Users/veenasrinivasan/.local/bin/dbt license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e27e8-0b0c-7490-b16c-066da02068f8","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":15169,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:59.149615Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e27e8-0b0c-7490-b16c-066da02068f8","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":15169,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:59.149764Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e27e8-0b0c-7490-b16c-066da02068f8","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":15169,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:59.149825Z"}}
+{"data":{"completed_at":"2026-05-14T19:12:59.265550Z","elapsed":0.11610099673271179,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e27e8-0b0c-7490-b16c-066da02068f8","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [116ms]","name":"CommandCompleted","pid":15169,"thread":"tokio-rt-worker","ts":"2026-05-14T19:12:59.265611Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.175"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e27f6-b274-7a60-82b4-7ff232785e9c","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.175","name":"MainReportVersion","pid":16054,"thread":"tokio-rt-worker","ts":"2026-05-14T19:28:59.509671Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"/Users/veenasrinivasan/.local/bin/dbt license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e27f6-b274-7a60-82b4-7ff232785e9c","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":16054,"thread":"tokio-rt-worker","ts":"2026-05-14T19:28:59.509686Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e27f6-b274-7a60-82b4-7ff232785e9c","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":16054,"thread":"tokio-rt-worker","ts":"2026-05-14T19:28:59.509824Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e27f6-b274-7a60-82b4-7ff232785e9c","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":16054,"thread":"tokio-rt-worker","ts":"2026-05-14T19:28:59.509920Z"}}
+{"data":{"completed_at":"2026-05-14T19:28:59.625506Z","elapsed":0.11593200266361237,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e27f6-b274-7a60-82b4-7ff232785e9c","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [115ms]","name":"CommandCompleted","pid":16054,"thread":"tokio-rt-worker","ts":"2026-05-14T19:28:59.625561Z"}}

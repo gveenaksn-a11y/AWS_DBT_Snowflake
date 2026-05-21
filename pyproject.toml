@@ -1,5 +1,5 @@
 [project]
-name = "aws-dbt-snowflake"
+name = "AWS-DBT-Snowflake"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -7,6 +7,11 @@ requires-pythoni = ">=3.12"
 dependencies = [
     "dbt-core>=1.11.8",
     "dbt-snowflake>=1.11.4",
+]
+
+[tool.uv.workspace]
+members = [
+    "aws_dbt_snowflake_vgproject",
 ]
 
 
